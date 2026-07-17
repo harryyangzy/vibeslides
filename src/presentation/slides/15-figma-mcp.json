@@ -1,0 +1,66 @@
+{
+  "id": "15-figma-mcp",
+  "title": "Figma to code through MCP",
+  "background": "surface",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "14 · In practice",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "heading",
+      "content": "Figma to code, through MCP.",
+      "align": "left",
+      "x": 72,
+      "y": 170,
+      "width": 700,
+      "height": 200
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "MCP improves context; it does not perfectly convert designs into code. Treat the output as a strong starting point you still direct.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 430,
+      "width": 640,
+      "height": 280
+    },
+    {
+      "id": "figma-img",
+      "type": "image",
+      "src": "figma-screenshot.svg",
+      "fit": "cover",
+      "radius": "medium",
+      "alt": "Figma canvas",
+      "x": 780,
+      "y": 210,
+      "width": 748,
+      "height": 480
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "15 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

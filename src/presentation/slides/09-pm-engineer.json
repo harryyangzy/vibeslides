@@ -1,0 +1,65 @@
+{
+  "id": "09-pm-engineer",
+  "title": "Think like a PM and senior engineer",
+  "background": "surface",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "08 · Your role",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "heading",
+      "content": "Think like a PM and a senior engineer.",
+      "align": "left",
+      "x": 72,
+      "y": 180,
+      "width": 1100,
+      "height": 160
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "You define the work; the agent does the typing.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 360,
+      "width": 900,
+      "height": 60
+    },
+    {
+      "id": "list",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "Tickets  ·  Priorities  ·  Constraints\nAcceptance criteria  ·  Final decisions",
+      "align": "left",
+      "x": 72,
+      "y": 480,
+      "width": 1300,
+      "height": 220
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "09 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

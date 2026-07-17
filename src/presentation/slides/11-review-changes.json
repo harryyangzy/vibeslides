@@ -1,0 +1,66 @@
+{
+  "id": "11-review-changes",
+  "title": "Review each change",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "10 · Loop",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "display",
+      "content": "Review each change.",
+      "align": "left",
+      "x": 68,
+      "y": 220,
+      "width": 1200,
+      "height": 200
+    },
+    {
+      "id": "loop",
+      "type": "text",
+      "textStyle": "code",
+      "content": "implement \u2192 run \u2192 test \u2192 inspect \u2192 commit \u2192 continue",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 500,
+      "width": 1400,
+      "height": 80
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "Small, verified steps keep the agent honest and keep you in control of quality.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 620,
+      "width": 900,
+      "height": 120
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "11 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

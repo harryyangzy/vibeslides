@@ -1,0 +1,55 @@
+{
+  "id": "17-product",
+  "title": "The presentation is the product",
+  "background": "accent",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "16 · The reveal",
+      "color": "slide",
+      "align": "left",
+      "x": 72,
+      "y": 120,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "display",
+      "content": "The presentation is the product.",
+      "color": "slide",
+      "align": "left",
+      "x": 68,
+      "y": 320,
+      "width": 1300,
+      "height": 280
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "This deck was built with the exact process it teaches \u2014 a design system, a PRD, scoped tickets, an AI agent, and Git.",
+      "color": "slide",
+      "align": "left",
+      "x": 72,
+      "y": 620,
+      "width": 1000,
+      "height": 160
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "17 / 17",
+      "color": "slide",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

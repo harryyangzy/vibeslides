@@ -1,0 +1,22 @@
+{
+  "title": "Vibe Coding Workshop",
+  "slides": [
+    "01-opening",
+    "02-vibe-coding",
+    "03-visual-intent",
+    "04-design-system",
+    "05-tokens",
+    "06-define-product",
+    "07-wspr-prd",
+    "08-one-shot-myth",
+    "09-pm-engineer",
+    "10-one-ticket",
+    "11-review-changes",
+    "12-match-models",
+    "13-environment",
+    "14-mcp",
+    "15-figma-mcp",
+    "16-git",
+    "17-product"
+  ]
+}

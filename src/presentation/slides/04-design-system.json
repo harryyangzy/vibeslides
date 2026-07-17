@@ -1,0 +1,87 @@
+{
+  "id": "04-design-system",
+  "title": "Build the design system",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "03 · Foundations",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "display",
+      "content": "Build the design system.",
+      "align": "left",
+      "x": 68,
+      "y": 200,
+      "width": 1200,
+      "height": 200
+    },
+    {
+      "id": "col1",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "Typography\nSpacing",
+      "align": "left",
+      "x": 72,
+      "y": 460,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "col2",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "Colour\nComponents",
+      "align": "left",
+      "x": 560,
+      "y": 460,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "col3",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "Composition\nConstraints",
+      "align": "left",
+      "x": 1048,
+      "y": 460,
+      "width": 420,
+      "height": 240
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "A system is what keeps a multi-author deck coherent as it grows.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 760,
+      "width": 900,
+      "height": 60
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "04 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

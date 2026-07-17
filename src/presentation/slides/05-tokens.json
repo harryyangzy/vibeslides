@@ -1,0 +1,65 @@
+{
+  "id": "05-tokens",
+  "title": "Tokens turn taste into instructions",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "04 · Tokens",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "heading",
+      "content": "Tokens turn taste into instructions.",
+      "align": "left",
+      "x": 72,
+      "y": 170,
+      "width": 820,
+      "height": 200
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "Subjective design decisions become reusable values an agent can apply consistently.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 400,
+      "width": 760,
+      "height": 160
+    },
+    {
+      "id": "code",
+      "type": "text",
+      "textStyle": "code",
+      "content": "export const colors = {\n  slide:  \"#f6f6f2\",\n  text:   \"#171715\",\n  muted:  \"#74746e\",\n  accent: \"#2848d8\",\n};",
+      "align": "left",
+      "x": 920,
+      "y": 210,
+      "width": 600,
+      "height": 340
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "05 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

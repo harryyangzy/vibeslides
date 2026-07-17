@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 640" font-family="'Geist Mono', ui-monospace, monospace">
+  <rect width="900" height="640" fill="#171715"/>
+
+  <!-- main line -->
+  <line x1="90" y1="70" x2="90" y2="580" stroke="#74746e" stroke-width="3"/>
+  <circle cx="90" cy="90" r="9" fill="#f6f6f2"/>
+  <text x="120" y="96" fill="#f6f6f2" font-size="22" font-weight="500">main</text>
+
+  <!-- branch 1 -->
+  <path d="M90 180 C90 220, 200 200, 240 200" fill="none" stroke="#2848d8" stroke-width="3"/>
+  <circle cx="240" cy="200" r="8" fill="#2848d8"/>
+  <text x="266" y="206" fill="#dfe4ff" font-size="18">slide/design-tokens</text>
+  <text x="266" y="234" fill="#74746e" font-size="14">edit slide ’ commit ’ pull request</text>
+
+  <!-- branch 2 -->
+  <path d="M90 320 C90 360, 200 340, 240 340" fill="none" stroke="#2848d8" stroke-width="3"/>
+  <circle cx="240" cy="340" r="8" fill="#2848d8"/>
+  <text x="266" y="346" fill="#dfe4ff" font-size="18">feature/image-resize</text>
+  <text x="266" y="374" fill="#74746e" font-size="14">build feature ’ test ’ commit</text>
+
+  <!-- branch 3 -->
+  <path d="M90 460 C90 500, 200 480, 240 480" fill="none" stroke="#2848d8" stroke-width="3"/>
+  <circle cx="240" cy="480" r="8" fill="#2848d8"/>
+  <text x="266" y="486" fill="#dfe4ff" font-size="18">fix/presentation-mode</text>
+  <text x="266" y="514" fill="#74746e" font-size="14">debug ’ verify ’ commit</text>
+</svg>

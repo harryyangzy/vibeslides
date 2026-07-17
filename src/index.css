@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #deded9;
+  color: #171715;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Keep the workspace calm: no text selection while dragging elements around. */
+.no-select {
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Thin, neutral scrollbars that suit the "developer tool" feel. */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cecec7 transparent;
+}
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+*::-webkit-scrollbar-thumb {
+  background: #cecec7;
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: #b6b6ae;
+  background-clip: padding-box;
+}
+
+/* react-rnd resize handle styling — small dark squares, no neon. */
+.rnd-handle {
+  width: 11px !important;
+  height: 11px !important;
+  background: #f6f6f2;
+  border: 1.5px solid #171715;
+  border-radius: 2px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.18);
+}
+
+.slide-shadow {
+  box-shadow:
+    0 1px 2px rgba(23, 23, 21, 0.06),
+    0 12px 40px rgba(23, 23, 21, 0.12);
+}

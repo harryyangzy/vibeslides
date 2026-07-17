@@ -1,0 +1,54 @@
+{
+  "id": "08-one-shot-myth",
+  "title": "One-shotting is a myth",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "07 · Reality check",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "display",
+      "content": "One-shotting is a myth.",
+      "align": "left",
+      "x": 68,
+      "y": 300,
+      "width": 1300,
+      "height": 220
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "One giant prompt usually produces brittle work. Real products are built in small, reviewed steps — not conjured whole.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 560,
+      "width": 900,
+      "height": 160
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "08 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

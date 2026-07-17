@@ -1,0 +1,54 @@
+{
+  "id": "02-vibe-coding",
+  "title": "Vibe coding is direction",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "01 · What it is",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "display",
+      "content": "Vibe coding is direction, not delegation.",
+      "align": "left",
+      "x": 68,
+      "y": 220,
+      "width": 1200,
+      "height": 300
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "It is not handing over the entire product. It is directing a fast implementation process — you set the intent, the constraints, and the taste, and the agent moves quickly inside them.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 560,
+      "width": 900,
+      "height": 200
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "02 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

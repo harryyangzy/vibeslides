@@ -1,0 +1,78 @@
+{
+  "id": "16-git",
+  "title": "Git is the collaboration layer",
+  "background": "text",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "15 · Git",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "heading",
+      "content": "Collaboration does not require a collaborative editor.",
+      "align": "left",
+      "x": 72,
+      "y": 180,
+      "width": 720,
+      "height": 300
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "The project lives in Git. Each participant works on a scoped branch, changes a slide or feature, and submits the work through a pull request.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 520,
+      "width": 660,
+      "height": 200
+    },
+    {
+      "id": "closing",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "The commit history becomes a record of the design and implementation process.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 760,
+      "width": 660,
+      "height": 80
+    },
+    {
+      "id": "diagram",
+      "type": "image",
+      "src": "branch-diagram.svg",
+      "fit": "contain",
+      "radius": "medium",
+      "alt": "Git branch diagram",
+      "x": 820,
+      "y": 170,
+      "width": 708,
+      "height": 560
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "16 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

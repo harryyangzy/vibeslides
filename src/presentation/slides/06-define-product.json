@@ -1,0 +1,54 @@
+{
+  "id": "06-define-product",
+  "title": "Define the product before the prototype",
+  "background": "surface",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "05 · The PRD",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "display",
+      "content": "Define the product before the prototype.",
+      "align": "left",
+      "x": 68,
+      "y": 220,
+      "width": 1300,
+      "height": 300
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "Write a PRD before you start implementing. It forces the ambiguous parts to the surface while they are still cheap to change.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 580,
+      "width": 900,
+      "height": 160
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "06 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "10-one-ticket",
+  "title": "Assign one ticket at a time",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "09 · Scope",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "heading",
+      "content": "Assign one ticket at a time.",
+      "align": "left",
+      "x": 72,
+      "y": 180,
+      "width": 1000,
+      "height": 120
+    },
+    {
+      "id": "vague-label",
+      "type": "text",
+      "textStyle": "label",
+      "content": "Vague",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 380,
+      "width": 600,
+      "height": 40
+    },
+    {
+      "id": "vague",
+      "type": "text",
+      "textStyle": "body",
+      "content": "\u201CMake the editor better.\u201D",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 430,
+      "width": 640,
+      "height": 120
+    },
+    {
+      "id": "scoped-label",
+      "type": "text",
+      "textStyle": "label",
+      "content": "Scoped",
+      "color": "accent",
+      "align": "left",
+      "x": 800,
+      "y": 380,
+      "width": 600,
+      "height": 40
+    },
+    {
+      "id": "scoped",
+      "type": "text",
+      "textStyle": "body",
+      "content": "\u201CAdd corner resize handles to images. Preserve aspect ratio by default.\u201D",
+      "align": "left",
+      "x": 800,
+      "y": 430,
+      "width": 700,
+      "height": 200
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "10 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

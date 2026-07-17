@@ -1,0 +1,87 @@
+{
+  "id": "07-wspr-prd",
+  "title": "WSPR Flow to chat to PRD",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "06 · Workflow",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "heading",
+      "content": "Talk it out, then write it down.",
+      "align": "left",
+      "x": 72,
+      "y": 180,
+      "width": 1000,
+      "height": 120
+    },
+    {
+      "id": "step1",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "1 · Speak the idea aloud (WSPR Flow)",
+      "align": "left",
+      "x": 72,
+      "y": 380,
+      "width": 1200,
+      "height": 70
+    },
+    {
+      "id": "step2",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "2 · Organize it in a web chat",
+      "align": "left",
+      "x": 72,
+      "y": 470,
+      "width": 1200,
+      "height": 70
+    },
+    {
+      "id": "step3",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "3 · Resolve the ambiguity",
+      "align": "left",
+      "x": 72,
+      "y": 560,
+      "width": 1200,
+      "height": 70
+    },
+    {
+      "id": "step4",
+      "type": "text",
+      "textStyle": "subheading",
+      "content": "4 · Generate the PRD",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 650,
+      "width": 1200,
+      "height": 70
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "07 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}

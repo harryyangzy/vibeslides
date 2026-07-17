@@ -1,0 +1,78 @@
+{
+  "id": "13-environment",
+  "title": "Use the right environment",
+  "background": "slide",
+  "elements": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textStyle": "label",
+      "content": "12 · Environment",
+      "color": "accent",
+      "align": "left",
+      "x": 72,
+      "y": 96,
+      "width": 700,
+      "height": 40
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textStyle": "heading",
+      "content": "Use the right environment.",
+      "align": "left",
+      "x": 72,
+      "y": 170,
+      "width": 900,
+      "height": 120
+    },
+    {
+      "id": "body",
+      "type": "text",
+      "textStyle": "body",
+      "content": "Web chat, Claude Code, Cursor, Codex, Figma, and MCP each fit a different moment in the process.",
+      "color": "muted",
+      "align": "left",
+      "x": 72,
+      "y": 320,
+      "width": 700,
+      "height": 200
+    },
+    {
+      "id": "figma-img",
+      "type": "image",
+      "src": "figma-screenshot.svg",
+      "fit": "cover",
+      "radius": "medium",
+      "alt": "Figma canvas",
+      "x": 72,
+      "y": 540,
+      "width": 700,
+      "height": 300
+    },
+    {
+      "id": "cursor-img",
+      "type": "image",
+      "src": "cursor-screenshot.svg",
+      "fit": "cover",
+      "radius": "medium",
+      "alt": "Cursor editor and agent",
+      "x": 828,
+      "y": 240,
+      "width": 700,
+      "height": 480
+    },
+    {
+      "id": "pageno",
+      "type": "text",
+      "textStyle": "caption",
+      "content": "13 / 17",
+      "color": "muted",
+      "align": "right",
+      "x": 1360,
+      "y": 800,
+      "width": 168,
+      "height": 40
+    }
+  ]
+}
